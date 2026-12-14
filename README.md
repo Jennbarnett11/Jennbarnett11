@@ -1,6 +1,6 @@
 ## Hi, I'm Jenn Barnett
 
-**Applied statistician and research methodologist** turning complex data into clear, actionable insight for public systems.
+**Applied research methodologist and data scientist** turning complex data into clear, actionable insight for public systems.
 
 I study how systems measure performance, and what goes wrong when they do: noisy metrics, scoring rules that reward chance, incentives that bend the data. I pair rigorous quantitative and qualitative methods with deep stakeholder engagement, so the people closest to the work shape the analysis. My work spans homelessness response systems (HMIS, HUD System Performance Measures), program evaluation, policy analysis and AI governance, with a focus on racial equity and on bridging research and practice.
 
